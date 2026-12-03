@@ -1,0 +1,6 @@
+# CAD source files (large binaries)
+cad/
+
+# OS files
+.DS_Store
+Thumbs.db
